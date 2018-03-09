@@ -8,3 +8,5 @@
 - Overall complexity of the system gets a little higher
 - Control gets harder to grasp for the un-trained eye
 ```
+
+[[Previous|dependency-inversion.graph]] | [[Next|ioc-unit-testing]]
