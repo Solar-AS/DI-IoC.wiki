@@ -12,5 +12,5 @@
 * Tests are usually ignorant of the container (except for the tests of the container!)
   * Auto-mocking containers exist, though
 
-[[Previous|di-ioc-containers] | [[Next|advanced-ioc-containers]]
+[[Previous|di-ioc-containers]] | [[Next|advanced-ioc-containers]]
 
