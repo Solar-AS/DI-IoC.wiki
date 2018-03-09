@@ -9,3 +9,5 @@
 * Dependency Injection
 * IoC Containers
 * _Exploring and comparing IoC Containers_
+
+[[Next|problem-to-solve]]
