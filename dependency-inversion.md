@@ -2,4 +2,4 @@
 
 Abstraction should not depend upon details. Details should depend on abstractions.
 
-[[Previous|problem-to-solve]] | [[Next|inversion-of-control]]
+[[Previous|problem-to-solve]] | [[Next|inversion-of-control.graph]]
