@@ -4,4 +4,4 @@
 * Follow "The Hollywood Principle"
 * Replacing collaborators should not have side-effects (LSP)
 
-[[Previous|dependency-inversion]] | [[Next|dependency-inversion-graph]]
+[[Previous|dependency-inversion]] | [[Next|dependency-inversion.graph]]
