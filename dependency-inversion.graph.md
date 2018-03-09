@@ -1,0 +1,1 @@
+[[img/IoC.png|alt=Inversion of Control]]
